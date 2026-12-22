@@ -1,0 +1,54 @@
+{
+  "place": "Columbus, Ohio (demo area)",
+  "simulated": [
+    "site locations",
+    "radio equipment",
+    "traffic"
+  ],
+  "sites": 150,
+  "last_week_of_data": "2026-11-23",
+  "status": {
+    "OK": 88,
+    "Full within 12 months": 25,
+    "Full now": 15,
+    "At risk": 14,
+    "Full within 6 months": 8
+  },
+  "backtest": [
+    {
+      "method": "LightGBM",
+      "wape": 0.0565,
+      "bias": 0.0003,
+      "full_sites_caught": 23,
+      "full_sites_missed": 4,
+      "false_alarms": 5
+    },
+    {
+      "method": "Last year plus growth",
+      "wape": 0.0715,
+      "bias": -0.0041,
+      "full_sites_caught": 25,
+      "full_sites_missed": 2,
+      "false_alarms": 10
+    },
+    {
+      "method": "No change",
+      "wape": 0.1002,
+      "bias": -0.084,
+      "full_sites_caught": 11,
+      "full_sites_missed": 16,
+      "false_alarms": 0
+    }
+  ],
+  "method_used": "LightGBM",
+  "risk_quantile": 0.9,
+  "share_of_weeks_under_risk_level": 0.881,
+  "budget_usd": 1500000,
+  "upgrades_needed": 48,
+  "capex_for_all_usd": 3088000,
+  "funded": 21,
+  "funded_capex_usd": 1482000,
+  "overload_avoided_if_all_funded": 108712,
+  "overload_avoided_by_ranking": 76540,
+  "overload_avoided_busiest_first": 72941
+}

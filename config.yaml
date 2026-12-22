@@ -1,0 +1,36 @@
+# Everything a planner would want to change lives here.
+# COSTS, GAINS AND LEAD TIMES ARE PLANNING ASSUMPTIONS, NOT VENDOR QUOTES. Replace them with yours.
+
+area:                     # used only when no OpenCelliD file is given
+  name: Columbus, Ohio (demo area)
+  lat: 39.9612
+  lon: -82.9988
+  sites: 150
+
+planning:
+  threshold: 0.70         # busy-hour utilisation that triggers an upgrade
+  risk_quantile: 0.90     # size upgrades for this demand level, not the average
+  budget_usd: 1500000
+  appraisal_years: 5
+  discount_rate: 0.08
+  nr_device_share: 0.60   # share of traffic from phones that can use the 5G carrier
+
+# Average downlink spectral efficiency (bits/s/Hz per sector) under load.
+carriers:
+  L700:  {mhz: 10,  efficiency: 1.5}
+  L1900: {mhz: 15,  efficiency: 1.7}
+  L2100: {mhz: 20,  efficiency: 1.8}
+  L2300: {mhz: 10,  efficiency: 1.8}
+
+options:
+  add_carrier:            # one more LTE carrier on every sector
+    {capex: 38000, opex_per_year: 2500, lead_months: 3}
+  sector_split:           # three sectors become six; interference keeps the gain below 2
+    {capex: 70000, opex_per_year: 7000, lead_months: 5, gain: 1.65}
+  add_5g:                 # mid-band 5G; carries only traffic from 5G phones
+    {capex: 145000, opex_per_year: 9500, lead_months: 7,
+     mhz: 100, efficiency: 4.5, downlink_share: 0.75}
+  small_cells:            # three small cells around the hotspot
+    {capex: 120000, opex_per_year: 16000, lead_months: 9, offload: 0.25}
+  cell_split:             # a new macro site nearby
+    {capex: 380000, opex_per_year: 44000, lead_months: 15, offload: 0.45, min_spacing_m: 500}

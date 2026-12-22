@@ -1,0 +1,49 @@
+rank,site_id,area_type,status,full_from,utilisation_now,utilisation_12m_peak,upgrade,capex_usd,lifetime_cost_usd,order_by,peak_utilisation_after,holds_2_years,overload_avoided,overload_avoided_per_1000_usd,funded
+1,SIM-148,rural,Full now,2026-11-23,0.86,1.016,Add L2100 carrier,38000,47982,Now,0.666,True,3568,74.37,True
+2,SIM-149,rural,Full now,2026-11-23,0.737,0.894,Add L2100 carrier,38000,47982,Now,0.622,True,2649,55.21,True
+3,SIM-071,rural,Full now,2026-11-23,0.891,1.106,Add L2100 carrier + Add L2300 carrier,76000,95964,Now,0.641,True,5008,52.19,True
+4,SIM-146,rural,Full now,2026-11-23,0.918,1.115,Add L2100 carrier + Add L2300 carrier,76000,95964,Now,0.614,True,4939,51.47,True
+5,SIM-012,rural,Full within 6 months,2027-01-11,0.676,0.868,Add L2100 carrier,38000,47982,Now,0.63,True,2419,50.41,True
+6,SIM-128,rural,Full now,2026-11-23,0.987,1.247,Add L2100 carrier + Split into 6 sectors,108000,145931,Now,0.555,True,6417,43.97,True
+7,SIM-076,urban,Full now,2026-11-23,0.922,1.057,Add 5G carrier,145000,182931,Now,0.547,True,7893,43.15,True
+8,SIM-011,rural,Full now,2026-11-23,0.808,1.032,Add L2100 carrier + Add L2300 carrier,76000,95964,Now,0.577,True,3955,41.21,True
+9,SIM-117,suburban,Full now,2026-11-23,0.891,1.107,Add L2100 carrier + Split into 6 sectors,108000,145931,Now,0.576,True,5965,40.88,True
+10,SIM-035,suburban,Full within 6 months,2026-12-21,0.697,0.826,Add L2100 carrier,38000,47982,Now,0.694,True,1843,38.41,True
+11,SIM-070,rural,Full now,2026-11-23,0.876,1.068,Add L1900 carrier,38000,47982,Now,0.558,True,1809,37.69,True
+12,SIM-039,suburban,Full now,2026-11-23,0.827,1.033,Add L2100 carrier + Add L2300 carrier,76000,95964,Now,0.613,True,3605,37.57,True
+13,SIM-129,suburban,Full now,2026-11-23,0.833,0.993,Add L2300 carrier + Split into 6 sectors,108000,145931,Now,0.629,True,5379,36.86,True
+14,SIM-127,suburban,Full now,2026-11-23,0.85,1.044,Add 5G carrier,145000,182931,Now,0.584,True,6583,35.99,True
+15,SIM-005,rural,Full within 12 months,2027-06-07,0.59,0.793,Add L2100 carrier,38000,47982,2027-03-08,0.625,True,1616,33.67,True
+16,SIM-029,rural,Full within 6 months,2027-05-03,0.613,0.785,Add L2100 carrier,38000,47982,2027-02-01,0.59,True,1546,32.23,True
+17,SIM-108,suburban,Full within 6 months,2026-12-21,0.695,0.935,Add L2100 carrier + Add L2300 carrier,76000,95964,Now,0.602,True,2916,30.39,True
+18,SIM-068,suburban,Full now,2026-11-23,0.789,0.939,Add L2300 carrier + Split into 6 sectors,108000,145931,Now,0.618,True,4413,30.24,True
+19,SIM-007,suburban,Full within 12 months,2027-07-19,0.669,0.817,Add L2100 carrier,38000,47982,2027-04-19,0.612,True,1415,29.49,True
+20,SIM-078,suburban,Full within 12 months,2027-07-26,0.616,0.768,Add L2100 carrier,38000,47982,2027-04-26,0.649,True,1378,28.71,True
+21,SIM-109,suburban,Full within 12 months,2027-06-21,0.673,0.814,Add L2100 carrier,38000,47982,2027-03-22,0.575,True,1224,25.51,True
+22,SIM-107,urban,Full within 6 months,2026-12-28,0.678,0.798,Add L2100 carrier,38000,47982,Now,0.646,True,1204,25.09,False
+23,SIM-050,suburban,Full within 12 months,2027-07-19,0.636,0.849,Add L2100 carrier + Add L2300 carrier,76000,95964,2027-04-19,0.573,True,2106,21.94,False
+24,SIM-009,urban,Full now,2026-11-23,0.718,0.865,Add L2300 carrier + Split into 6 sectors,108000,145931,Now,0.569,True,3092,21.19,False
+25,SIM-089,rural,Full within 12 months,2027-08-02,0.577,0.721,Add L2100 carrier,38000,47982,2027-05-03,0.555,True,994,20.72,False
+26,SIM-038,suburban,Full within 12 months,2027-10-04,0.563,0.757,Split into 6 sectors,70000,97949,2027-05-03,0.698,True,1965,20.06,False
+27,SIM-135,rural,Full within 12 months,2027-07-05,0.552,0.752,Add L1900 carrier + Add L2300 carrier,76000,95964,2027-04-05,0.624,True,1836,19.13,False
+28,SIM-077,rural,Full within 12 months,2027-07-19,0.549,0.716,Add L2100 carrier,38000,47982,2027-04-19,0.538,True,880,18.35,False
+29,SIM-086,suburban,Full within 12 months,2027-08-23,0.604,0.804,Add L2300 carrier + Split into 6 sectors,108000,145931,2027-03-22,0.591,True,2633,18.04,False
+30,SIM-061,urban,Full within 12 months,2027-09-06,0.542,0.784,Add L2300 carrier + Split into 6 sectors,108000,145931,2027-04-05,0.599,True,2606,17.86,False
+31,SIM-142,urban,Full now,2026-11-23,0.766,0.849,Split into 6 sectors,70000,97949,Now,0.612,True,1703,17.39,False
+32,SIM-119,urban,Full within 12 months,2027-09-06,0.573,0.779,Add L2300 carrier + Split into 6 sectors,108000,145931,2027-04-05,0.589,True,2495,17.1,False
+33,SIM-030,suburban,Full within 12 months,2027-09-06,0.628,0.77,Split into 6 sectors,70000,97949,2027-04-05,0.644,True,1616,16.49,False
+34,SIM-084,suburban,Full within 12 months,2027-09-27,0.59,0.738,Add L2100 carrier,38000,47982,2027-06-28,0.544,True,687,14.32,False
+35,SIM-014,urban,Full within 12 months,2027-09-20,0.601,0.753,Split into 6 sectors,70000,97949,2027-04-19,0.637,True,1386,14.15,False
+36,SIM-017,rural,Full within 12 months,2027-07-26,0.573,0.706,Add L2100 carrier,38000,47982,2027-04-26,0.505,True,618,12.87,False
+37,SIM-072,suburban,Full within 12 months,2027-11-01,0.571,0.713,Split into 6 sectors,70000,97949,2027-05-31,0.609,True,1194,12.19,False
+38,SIM-081,suburban,Full within 12 months,2027-11-08,0.548,0.717,Split into 6 sectors,70000,97949,2027-06-07,0.637,True,1131,11.55,False
+39,SIM-093,rural,Full within 12 months,2027-08-30,0.548,0.705,Add L2100 carrier,38000,47982,2027-05-31,0.499,True,519,10.82,False
+40,SIM-006,rural,Full within 12 months,2027-11-01,0.494,0.712,Add L1900 carrier,38000,47982,2027-08-02,0.456,True,507,10.58,False
+41,SIM-065,rural,Full within 12 months,2027-05-31,0.565,0.744,Add L1900 carrier,38000,47982,2027-03-01,0.391,True,426,8.88,False
+42,SIM-067,rural,Full within 6 months,2027-05-24,0.58,0.752,Add L1900 carrier,38000,47982,2027-02-22,0.386,True,425,8.86,False
+43,SIM-101,suburban,Full within 12 months,2027-11-08,0.61,0.711,Add L2100 carrier,38000,47982,2027-08-09,0.571,True,424,8.83,False
+44,SIM-098,rural,Full within 6 months,2027-05-03,0.621,0.775,Add L1900 carrier,38000,47982,2027-02-01,0.36,True,339,7.07,False
+45,SIM-003,rural,Full within 12 months,2027-08-09,0.56,0.728,Add L1900 carrier,38000,47982,2027-05-10,0.383,True,329,6.87,False
+46,SIM-088,suburban,Full within 12 months,2027-10-11,0.607,0.731,Split into 6 sectors,70000,97949,2027-05-10,0.584,True,560,5.72,False
+47,SIM-049,rural,Full within 6 months,2027-05-17,0.594,0.755,Add L1900 carrier,38000,47982,2027-02-15,0.352,True,255,5.32,False
+48,SIM-097,rural,Full within 12 months,2027-07-26,0.567,0.714,Add L1900 carrier,38000,47982,2027-04-26,0.363,True,242,5.04,False
