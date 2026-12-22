@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+# Downloads and generated traffic stay local. Only the example results are committed.
+data/*
+!data/README.md
+/outputs/
